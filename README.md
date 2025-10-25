@@ -1,2 +1,11 @@
 # quiz_weather_combo_apps
-ExamTask_5
+
+# Flutter 3.35.7 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision adc9010625 (4 days ago) • 2025-10-21 14:16:03 -0400
+Engine • hash 6b24e1b529bc46df7ff397667502719a2a8b6b72 (revision 035316565a) (3 days ago) • 2025-10-21 14:28:01.000Z
+Tools • Dart 3.9.2 • DevTools 2.48.0
+
+# Android studio -Emulator: Pixel 9Pro
+
+# It is coded in such a way that both real Api and fake Api will work.
+
